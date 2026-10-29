@@ -23,6 +23,7 @@ ellipse(220, 230, 100, 170);
 // head
 noStroke();
 ellipse(180, 190, 167, 103);  //67 ehehehehehehh
+
 //eyes
 fill(0);
 ellipse(130, 210, 10, 10);
