@@ -12,7 +12,7 @@ void setup() {
 }
 void draw() {
   background(0);
-  //println();
+  //println("ghostX is " + ghostX);
   ghostX = min(ghostX + speed, width - 50);
   ghostY = mouseY;
   fill(255, 0, 0);
