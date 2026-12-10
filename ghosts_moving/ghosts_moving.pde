@@ -1,8 +1,10 @@
 //ghosts moving
 //a ghost that moves
 // by: ibu :3
-int ghostY = 300;
-int ghostX = 80;
+//data dict
+int ghostY = 0;
+int ghostX = 50;
+int speed = 2;
 //ghosty boi
 void setup() {
   size(400, 400);
@@ -11,7 +13,7 @@ void setup() {
 void draw() {
   background(0);
   //println();
-  ghostX = min(ghostX + 2, width - 50);
+  ghostX = min(ghostX + speed, width - 50);
   ghostY = mouseY;
   fill(255, 0, 0);
   ellipse(ghostX, ghostY, 100, 100);
